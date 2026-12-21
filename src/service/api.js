@@ -2,7 +2,7 @@ import axios from "axios";
 
 // const BASE_URL = "http://172.20.10.5:8000"; // mobile
 // const BASE_URL = "http://172.20.10.5:8000";
-const BASE_URL = "https://moneza-backend.onrender.com";
+const BASE_URL = "https://13.204.87.152";
 
 
 const apiCall = async (endpoint, options = {}) => {
